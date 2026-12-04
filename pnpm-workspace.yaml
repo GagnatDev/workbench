@@ -5,7 +5,11 @@ packages:
 
 overrides:
   brace-expansion@2: 2.1.8
-  brace-expansion@5: 5.1.0
+  brace-expansion@5: 5.1.2
+
+# 9.0.1 backports glob 14 for GHSA-3g3m-2fjr-6pw4 and was still inside the 24h gate.
+minimumReleaseAgeExclude:
+  - node-pg-migrate@9.0.1
 
 allowBuilds:
   sharp: true
