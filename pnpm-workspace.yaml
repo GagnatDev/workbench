@@ -7,7 +7,11 @@ overrides:
   brace-expansion@2: 2.1.8
   brace-expansion@5: 5.1.2
 
-# 9.0.1 backports glob 14 for GHSA-3g3m-2fjr-6pw4 and was still inside the 24h gate.
+# 9.0.1 backports glob 14.0.7. GHSA-3g3m-2fjr-6pw4 was already patched in glob
+# 13.0.7; GHSA-qxr8-q827-836c (ignore-pattern brace expansion) is patched in
+# glob >=14.0.6 and only applies when useGlob is set. This app's runner does
+# not set useGlob. Exclusion is pinned to this exact version so the default
+# 24h minimumReleaseAge still applies to everything else.
 minimumReleaseAgeExclude:
   - node-pg-migrate@9.0.1
 

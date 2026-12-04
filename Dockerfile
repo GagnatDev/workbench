@@ -31,7 +31,7 @@ RUN pnpm --filter @workbench/frontend run build \
  && pnpm --filter @workbench/backend run build
 
 # -----------------------------------------------------------------------------
-# Stage 2: Runtime (Node 24.22.3, no node_modules — everything is bundled)
+# Stage 2: Runtime (Node 24.23.0, no node_modules — everything is bundled)
 # -----------------------------------------------------------------------------
 FROM node:24.23.0-alpine
 WORKDIR /app
